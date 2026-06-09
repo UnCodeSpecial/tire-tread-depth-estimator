@@ -1,0 +1,25 @@
+# --- Model weights: kept private, served from a private HF repo at runtime ---
+*.pth
+*.pt
+*.safetensors
+*.onnx
+
+# --- Dataset: private / proprietary, not for redistribution ---
+jpeg_images/
+*.heic
+*.HEIC
+*.HEIF
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
